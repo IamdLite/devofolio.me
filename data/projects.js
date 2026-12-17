@@ -13,19 +13,19 @@ const gh = (repo) => `https://github.com/IamdLite/${repo}`;
 export const projects = [
   {
     slug: "seam-exploitation",
-    title: "Seam Exploitation in Agentic AI Stacks",
-    tagline: "Chaining attacks across MCP and A2A, the protocols AI agents use to call tools and delegate tasks.",
+    title: "Why Spec-Compliant MCP–A2A Deployments Remain Vulnerable",
+    tagline: "Measured attack chains across the seam between MCP and A2A, and the Cross-Protocol Trust Propagation model that closes them. Presented at ИБСТП 2026.",
     category: "research",
     year: 2026,
     featured: true,
-    stack: ["Python", "MCP", "A2A", "Bash"],
+    stack: ["Python", "MCP", "A2A v1.0", "a2a-sdk", "LangGraph", "TLA+"],
     repo: gh("Seam-Exploitation-in-Agentic-AI-Stacks"),
     preview: { type: "demo", component: "DemoSeamAttack" },
     highlights: [
-      "Orchestrator, two specialist agents and two MCP servers wired into a deliberately vulnerable baseline.",
-      "Four scenarios: token scope bleed, agent-card spoofing, cross-protocol prompt injection, privilege persistence after revocation.",
-      "30 trials per scenario with structured JSONL logs and 95% Wilson confidence intervals.",
-      "Countermeasures studied: OAuth 2.1 token binding, signed agent cards, cross-protocol revocation broadcast.",
+      "Two FastMCP servers and three A2A v1.0 agents with EdDSA tokens (RFC 8707 audience) and Ed25519-signed agent cards, driven through four STRIDE-mapped attack chains.",
+      "Six defence configurations × 30 trials each (95% Wilson intervals): a spec-compliant deployment closes only token-scope bleed.",
+      "The CPTP model's three backward-compatible extensions (token–server binding with cross-layer revocation, card attestation, a semantic firewall) close all four, with no measurable overhead.",
+      "Checked against six production LLM orchestrators, a LangGraph + a2a-sdk re-implementation, a 24-payload adversarial corpus and a TLA+ model.",
     ],
   },
   {

@@ -1,20 +1,23 @@
-// status: published | review | preprint | ongoing | report
+// status: published | presented | review | preprint | ongoing | report
 export const research = [
   {
-    title: "Seam Exploitation in Agentic AI Stacks: An Empirical Study of Cross-Protocol Attack Chaining Across MCP and A2A",
+    title: "Why Specification-Compliant MCP–A2A Deployments Remain Vulnerable, and a Cross-Protocol Trust Propagation Model",
     year: 2026,
-    status: "review",
-    venue: "Submitted to AAIRJ",
+    status: "presented",
+    venue: "Presented at ИБСТП 2026 (SibADI) · Dec 2026",
     area: "AI security",
     abstract:
-      "MCP and A2A are each analysed in isolation, but real agent stacks join them. The seam between A2A task delegation and MCP tool calls is where identity, token scope and revocation signals should propagate, and in a baseline configuration they don't. I built a reproducible testbed and measured four cross-protocol attack chains over 30 trials each.",
+      "Agent stacks join MCP (tool access) and A2A (delegation), but the two protocols share a data plane and no control plane, so identity, token scope and revocation never cross the seam between them. On a reproducible testbed with two MCP servers and three A2A agents, four STRIDE-mapped attack chains were run 30 times each under six defence configurations. The contribution is the Cross-Protocol Trust Propagation (CPTP) model: three backward-compatible extensions that add the missing control plane.",
     findings: [
-      "Token scope bleeds from a read-only MCP server to an admin one.",
-      "A forged A2A agent card is accepted without verification.",
-      "MCP echo output re-routes A2A delegation (cross-protocol prompt injection).",
-      "Privileges persist in A2A state after MCP revocation.",
+      "A strictly specification-compliant deployment (audience-bound MCP OAuth, A2A v1.0 signed cards) stops only token-scope bleed; agent spoofing, cross-protocol injection and post-revocation access stay open.",
+      "CPTP (token–server binding with cross-layer revocation, mandatory card attestation, a semantic firewall) closes all four, with no measurable latency cost.",
+      "With six production LLMs as orchestrator, injection success ranged from 0% for four models to 60% for GPT-4o-mini and 100% for Llama-4 Scout: alignment is not a defence.",
+      "A rule-based firewall was evaded by 15 of 24 adversarial payloads; an LLM-classifier gate caught all 24 with no false positives on benign outputs.",
     ],
-    links: [{ label: "Testbed", url: "https://github.com/IamdLite/Seam-Exploitation-in-Agentic-AI-Stacks", icon: "simple-icons:github" }],
+    links: [
+      { label: "Testbed", url: "https://github.com/IamdLite/Seam-Exploitation-in-Agentic-AI-Stacks", icon: "simple-icons:github" },
+      { label: "Slides", url: "https://docs.google.com/presentation/d/1s4wBXimIidPGXvcnFrdTu5v10fKAZEgoEslFY0omlQ4/edit?usp=sharing", icon: "ph:presentation-chart-bold" },
+    ],
     project: "/projects/seam-exploitation",
   },
   {
@@ -100,6 +103,7 @@ export const research = [
 
 export const researchStatus = {
   published: { label: "Published", tone: "neon" },
+  presented: { label: "Presented", tone: "neon" },
   review: { label: "Under review", tone: "warn" },
   preprint: { label: "Preprint", tone: "ice" },
   ongoing: { label: "In progress", tone: "hot" },

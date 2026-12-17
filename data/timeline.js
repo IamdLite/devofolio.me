@@ -12,6 +12,15 @@ export const timelineKinds = {
 
 export const timeline = [
   {
+    kind: "research",
+    date: "2026-12",
+    when: "Dec 2026",
+    title: "Why specification-compliant MCP–A2A deployments remain vulnerable",
+    org: "Paper presented at the ИБСТП 2026 conference (SibADI), with Prof. M. Mazzara",
+    points: ["Measured four cross-protocol attack chains on AI agent stacks and proposed the Cross-Protocol Trust Propagation (CPTP) model, which closes all four."],
+    link: "/research",
+  },
+  {
     kind: "work",
     date: "2026-04",
     when: "Apr 2026 — Aug 2026",
