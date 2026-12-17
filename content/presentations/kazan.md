@@ -4,7 +4,7 @@ title: "My Beautiful City Kazan, Russia [RU]"
 community: "iamdLite"
 icon: "github"
 cover: "/content/presentations/kazan.png"
-date: "2024-5-16"
+date: "2024-05-16"
 url: "https://drive.google.com/file/d/1Ht6sZ-rgvvNL3VYHAWnpu_rETmHHXTmS/view?usp=sharing"
 head:
   meta:

@@ -4,7 +4,7 @@ title: "Insecurity in Cameroon's Cyberspace"
 community: "STEM Ignite | Eofbit Society"
 icon: "github"
 cover: "/content/presentations/cyberspace-cam-bootcamp.png"
-date: "2022-9-1"
+date: "2022-09-01"
 url: "https://docs.google.com/presentation/d/14s6IHPLWEvlV-b4607V-_f5EHSs8gKwIpMan5-bk3Mw/edit?usp=sharing"
 head:
   meta:
